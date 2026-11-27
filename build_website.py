@@ -1333,7 +1333,7 @@ html_template = """<!DOCTYPE html>
 </html>
 """
 
-with open("index.html", "w", encoding="utf-8") as f:
-    f.write(html_template)
-
-print("Website index.html generated successfully!")
+if __name__ == '__main__':
+    with open("index.html", "w", encoding="utf-8") as f:
+        f.write(html_template)
+    print("Website index.html generated successfully!")
