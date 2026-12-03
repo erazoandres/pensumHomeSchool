@@ -38,23 +38,23 @@ flowchart LR
 
 ---
 
-### MÓDULO 1 (Mes 1): Soporte Técnico Inteligente y Diagnóstico Rápido
+### MÓDULO 1 (Mes 1): Soporte Técnico Inteligente & Diagnóstico Express: Doctor PC
 *Base oficial: Diagnóstico de fallas, mantenimiento preventivo, controladores, incidencias y seguridad eléctrica.*
-* **Semana 1:** Diagnóstico de la computadora con herramientas visuales: saber el estado del procesador, temperaturas y salud del disco en 1 minuto (CrystalDiskInfo).
-* **Semana 2:** ¿Por qué se pone lenta una computadora? Optimización práctica de inicio, eliminación segura de archivos basura y desinstalación limpia.
-* **Semana 3:** Asistencia técnica remota segura: cómo ayudar a un familiar o cliente a distancia usando herramientas como AnyDesk o RustDesk.
-* **Semana 4 (Proyecto del Módulo):** *"Guía Rápida de Primeros Auxilios Técnicos"*: Protocolo visual de solución para las 5 fallas más comunes de computadoras.
-* *Respaldo Asincrónico:* Árbol de soluciones en PDF descargable con soluciones paso a paso.
+* **Semana 1 (Doctor PC: Chequeo Médico de tu Máquina):** El rayo X visual de tu computadora. Con herramientas portables de 1 clic (CrystalDiskInfo y HWMonitor), auditan la "salud y puntos de vida" del disco duro (SMART) y la temperatura del procesador con barras de salud estilo videojuego de rol.
+* **Semana 2 (El Gran Reto del Cronómetro):** El Modo Turbo: ¡Acelera tu PC como un F1 en 15 minutos! Miden con cronómetro el tiempo de inicio, desactivan aplicaciones vampiro en segundo plano y limpian temporales, celebrando en vivo los segundos ganados.
+* **Semana 3 (Simulacro de Rescate en Parejas):** Telepatía digital segura con AnyDesk / RustDesk: un compañero simula un problema gracioso en su pantalla y el otro toma el control a distancia con código temporal para solucionarlo en vivo por voz.
+* **Semana 4 (Proyecto del Módulo):** *"El Botiquín Digital del Hogar: Guía Visual de Primeros Auxilios Técnicos"*: Infografía coleccionable interactiva estilo árbol de decisiones de videojuego para resolver las 5 fallas más comunes de la casa ("Sin internet", "Pantalla congelada", "Audio mudo").
+* *Respaldo Asincrónico:* Árbol de soluciones visual en PDF descargable con soluciones paso a paso listas para imprimir o consultar.
 
 ---
 
-### MÓDULO 2 (Mes 2): Redes Prácticas, Conectividad y Consumo de Datos (APIs)
+### MÓDULO 2 (Mes 2): Redes Prácticas, Trucos de Conectividad y Consumo de APIs Pop
 *Base oficial: Redes, periféricos y conectividad, protección de datos y solución de incidencias.*
-* **Semana 1:** Cómo optimizar el Wi-Fi en casa: frecuencias 2.4 vs 5 GHz, pruebas de velocidad y cómo cambiar el DNS para navegar más rápido.
-* **Semana 2:** ¿Qué es una API en palabras simples? Entender cómo se comunican las aplicaciones en internet sin complicarse.
-* **Semana 3:** Conectar páginas web con datos del mundo real: mostrar el clima en vivo, cotizaciones o noticias con llamadas sencillas de JavaScript (`fetch`).
-* **Semana 4 (Proyecto del Módulo):** *"Widget o Tablero Web en Vivo"*: Página web que muestra información actualizada automáticamente desde internet.
-* *Respaldo Asincrónico:* Plantilla con código base para consultar datos en 3 líneas de código.
+* **Semana 1 (Cazadores de Señal y Hacks de Wi-Fi):** Misión 'Radar de Cobertura': mapean la señal de su casa con apps visuales para hallar la zona dorada de Wi-Fi, configuran DNS gamer (Cloudflare 1.1.1.1 / Google) y ven caer el ping en vivo con pruebas de velocidad.
+* **Semana 2 (La Máquina Expendedora de Datos):** El Safari de APIs: exploran APIs públicas divertidas desde el navegador (PokeAPI, chistes, memes, clima) y al cambiar un número o nombre en la URL ven cambiar las imágenes y datos en tiempo real sin escribir código pesado.
+* **Semana 3 (Vibe Coding Mágico con IA):** Taller de Invocación Web: le piden a la IA en lenguaje natural (*"Crea una tarjeta interactiva con un botón para mostrar un nuevo Pokémon o meme con efectos"*), conectando datos vivos en 3 clics con cero fricción de sintaxis manual.
+* **Semana 4 (Proyecto del Módulo):** *"Mi Tablero Widget Pop: Datos en Vivo Publicados en Internet"*: Publicación con 1 clic en la nube (Vercel / Netlify), código QR generado y prueba en vivo abriendo su widget directamente en la pantalla de su teléfono celular.
+* *Respaldo Asincrónico:* Plantilla interactiva con código base preconfigurado para probar APIs en 3 clics.
 
 ---
 

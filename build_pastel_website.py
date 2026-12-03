@@ -125,14 +125,22 @@ html_template = """<!DOCTYPE html>
                 </div>
             </div>
 
-            <!-- Grade Toggle Buttons (Pastel Pill Style) -->
-            <div class="flex items-center gap-2.5 p-1.5 rounded-2xl bg-paneldark border-[2.5px] border-inkborder">
-                <button id="btn-grade-4" onclick="setGrade(4)" class="px-5 py-2 rounded-xl text-xs sm:text-sm font-extrabold border-[2px] border-inkborder bg-coral text-[#0A0F1D] shadow-fun-sm transition-all transform active:translate-y-0.5 active:shadow-fun-active">
-                    4to Grado: Web & 3D
-                </button>
-                <button id="btn-grade-5" onclick="setGrade(5)" class="px-5 py-2 rounded-xl text-xs sm:text-sm font-extrabold border-[2px] border-transparent text-slate-300 hover:text-white transition-all">
-                    5to Grado: Firebase & IA
-                </button>
+            <!-- Actions Area: Grade Toggle Buttons & Link to Tutor Portal -->
+            <div class="flex flex-wrap items-center gap-2.5">
+                <div class="flex items-center gap-2.5 p-1.5 rounded-2xl bg-paneldark border-[2.5px] border-inkborder">
+                    <button id="btn-grade-4" onclick="setGrade(4)" class="px-5 py-2 rounded-xl text-xs sm:text-sm font-extrabold border-[2px] border-inkborder bg-coral text-[#0A0F1D] shadow-fun-sm transition-all transform active:translate-y-0.5 active:shadow-fun-active">
+                        4to Grado: Web & 3D
+                    </button>
+                    <button id="btn-grade-5" onclick="setGrade(5)" class="px-5 py-2 rounded-xl text-xs sm:text-sm font-extrabold border-[2px] border-transparent text-slate-300 hover:text-white transition-all">
+                        5to Grado: Firebase & IA
+                    </button>
+                </div>
+
+                <!-- Tutor Guide Portal Link -->
+                <a href="guia_tutor.html" class="px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-black border-[2.5px] border-inkborder bg-butter hover:bg-butter/90 text-[#0A0F1D] shadow-fun-sm flex items-center gap-2 transition-all transform active:translate-y-0.5" title="Abrir la Guía del Tutor y Recursos de Clase">
+                    <span>👨‍🏫</span>
+                    <span>Portal del Tutor</span>
+                </a>
             </div>
 
         </header>
@@ -217,9 +225,9 @@ html_template = """<!DOCTYPE html>
             <div class="flex items-center gap-2">
                 <span>🎒 Home School 2026</span>
                 <span>•</span>
-                <span>Lunes a Viernes 7:00 a 7:40 AM</span>
-                <span>•</span>
-                <span class="text-coral font-black">Cero tareas diarias</span>
+                <a href="guia_tutor.html" class="text-butter hover:underline flex items-center gap-1 font-black">
+                    <span>👨‍🏫 Acceso a Guía del Tutor y Recursos</span>
+                </a>
             </div>
             <div class="flex items-center gap-3">
                 <span class="px-2.5 py-1 rounded-lg bg-mint text-[#0A0F1D] border-[1.5px] border-inkborder text-[11px] font-black">
@@ -432,7 +440,6 @@ html_template = """<!DOCTYPE html>
                                         <span>📅 Avance Semanal:</span>
                                         <span class="font-normal text-slate-300">Se califica el viernes en los últimos 10 min de clase.</span>
                                     </span>
-                                    <span class="font-black px-2 py-0.5 rounded bg-mint text-[#0A0F1D] border border-inkborder text-[10px]">Cero Tareas</span>
                                 </div>
 
                             </div>

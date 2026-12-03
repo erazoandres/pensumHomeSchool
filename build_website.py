@@ -8,88 +8,88 @@ modules_4to = [
     {
         "id": "4-1",
         "mes": 1,
-        "titulo": "Hardware Práctico y Herramientas del Creador Digital",
-        "tagline": "Deconstrucción visual de la PC y configuración de la estación de trabajo digital",
-        "icono": "cpu",
+        "titulo": "Hardware Práctico & Laboratorio Gamer: Arma y Personaliza tu Estación",
+        "tagline": "Simulador 3D tipo videojuego, estación de trabajo personalizada y cero fricción",
+        "icono": "gamepad-2",
         "color": "from-blue-500 to-cyan-500",
-        "tag": "Hardware & Tools",
-        "proyecto": "Ficha Técnica Visual de Componentes y Estación VS Code Optimizada",
+        "tag": "Hardware & Gaming Lab",
+        "proyecto": "Showroom Virtual: Mi Estación Gamer (BattleStation) y Ficha Interactiva",
         "semanas": [
             {
                 "semana": 1,
-                "titulo": "Anatomía Interna de la Computadora en 3D",
-                "componente": "Arquitectura de computadoras: CPU, GPU, memoria RAM DDR4/DDR5, almacenamiento SSD NVMe vs SATA y placa madre.",
-                "metodologia": "Exploración interactiva con simulador 3D web. Desarme y ensamble virtual guiado en 20 minutos sin tocar piezas físicas.",
-                "habilidad": "Capacidad de identificar cualquier componente interno de una laptop o desktop y saber para qué sirve y cómo influye en la velocidad.",
-                "justificacion": "Quita el miedo a la máquina; un profesional digital debe comprender el hardware sobre el que corre su software para saber qué comprar y cómo optimizarlo."
+                "titulo": "Desarmando y Ensamblando una PC Gamer en 3D",
+                "componente": "Arquitectura interna con analogías de videojuegos: CPU (cerebro), GPU (gráficos 3D), RAM (mochila rápida) y SSD NVMe (cofre del tesoro).",
+                "metodologia": "Misión interactiva con simulador 3D web (estilo PC Building Simulator). Ensamblan componentes, encienden luces RGB virtuales y celebran el arranque exitoso sin riesgo físico.",
+                "habilidad": "Identificar sin miedo cualquier pieza interna de una PC/laptop, comprendiendo su función con analogías visuales claras y divertidas.",
+                "justificacion": "Quita el miedo a la tecnología desde la primera clase; aprender jugando genera entusiasmo inmediato y curiosidad para conectarse a las 7:00 AM."
             },
             {
                 "semana": 2,
-                "titulo": "Puertos, Cables y Periféricos Modernos",
-                "componente": "Estándares de conectividad: USB-C, Thunderbolt, HDMI 2.1, DisplayPort, adaptadores y hubs multipuerto.",
-                "metodologia": "Taller visual comparativo: demostración en cámara de cables reales y diagramas de compatibilidad de resoluciones y tasas de refresco.",
-                "habilidad": "Saber elegir el cable y adaptador correcto para monitores, micrófonos y almacenamiento externo sin perder velocidad de transmisión.",
-                "justificacion": "Evita gastos innecesarios en adaptadores incorrectos y prepara al estudiante para montar configuraciones multimonitor eficientes."
+                "titulo": "El Desafío de los Cables y Conexiones: Misión Detective",
+                "componente": "Conectividad moderna: USB-C, Thunderbolt, HDMI 2.1, DisplayPort y adaptadores para streaming, consolas y doble pantalla.",
+                "metodologia": "Juego de rol 'Detective de Conexiones': quiz interactivo en vivo y reto express de 5 minutos conectando un celular o tablet como segunda pantalla de la PC.",
+                "habilidad": "Elegir el cable y puerto exacto para monitores, audífonos o controles sin perder velocidad de transmisión ni calidad de imagen.",
+                "justificacion": "Resuelve dilemas tecnológicos cotidianos del estudiante de forma lúdica y práctica, logrando victorias rápidas y tangibles en casa."
             },
             {
                 "semana": 3,
-                "titulo": "Entorno Profesional: Visual Studio Code",
-                "componente": "Configuración de IDE: VS Code, extensiones clave (Live Server, Prettier, Auto Rename Tag) y atajos de teclado esenciales.",
-                "metodologia": "Configuración paso a paso en vivo (live setup): cada alumno instala y personaliza su editor viendo los cambios en tiempo real.",
-                "habilidad": "Dominio de la herramienta estándar de la industria mundial para editar código y proyectos web.",
-                "justificacion": "Sustituye editores anticuados por el estándar real del mercado tecnológico que usarán en cualquier universidad o empresa."
+                "titulo": "Tunear la Nave de Código: VS Code Gamer, Temas Neón y Mascotas",
+                "componente": "Configuración amigable de Visual Studio Code: temas de alto impacto visual (Cyberpunk, SynthWave, Dracula) y extensiones lúdicas (VS Code Pets).",
+                "metodologia": "Taller 'Pimp My Code': configuran su editor con un instalador guiado, activan su mascota virtual (un gatito o dragón caminando en pantalla) y efectos visuales al escribir.",
+                "habilidad": "Instalar, personalizar y dominar el editor de software más prestigioso del mundo sintiéndolo como su videojuego favorito.",
+                "justificacion": "Cero fricción de instalación; transformar el editor de código en un espacio lúdico y visual elimina la intimidación inicial hacia la programación."
             },
             {
                 "semana": 4,
-                "titulo": "Proyecto Modular 1: Puesta a Punto",
-                "componente": "Integración de especificaciones de hardware y verificación de entorno de desarrollo.",
-                "metodologia": "Hackathon de 40 minutos en clase: elaboración de la ficha técnica digital y verificación cruzada entre compañeros.",
-                "habilidad": "Capacidad de documentar técnicamente una computadora y justificar un presupuesto de compra de equipo.",
-                "justificacion": "Aplica lo aprendido en una habilidad comercial: asesorar a un cliente o a sí mismo en la compra de equipo informático."
+                "titulo": "Proyecto Modular 1: Showroom de mi BattleStation",
+                "componente": "Integración visual de especificaciones de hardware y personalización de la estación de trabajo digital.",
+                "metodologia": "Feria de BattleStations en vivo: usan una plantilla interactiva para diseñar la tarjeta de su PC soñada con barras de poder estilo RPG/Pokémon y su VS Code tuneado.",
+                "habilidad": "Documentar y presentar especificaciones técnicas de forma creativa y estética, lista para compartir con amigos y familia.",
+                "justificacion": "Cierra el primer mes con un entregable divertido y visualmente gratificante que genera orgullo y motivación para continuar el año escolar."
             }
         ]
     },
     {
         "id": "4-2",
         "mes": 2,
-        "titulo": "Organización de Archivos y Portafolio en GitHub",
-        "tagline": "Estructuras maestras en la nube y presencia profesional sin comandos oscuros",
+        "titulo": "Organización Mágica de Archivos & Mi Portafolio Épico en GitHub",
+        "tagline": "De la carpeta del caos a una bóveda digital con badges y trofeos en GitHub",
         "icono": "folder-git-2",
         "color": "from-emerald-500 to-teal-500",
-        "tag": "Git & Cloud",
-        "proyecto": "Perfil de GitHub con Portafolio Personal Documentado en Markdown",
+        "tag": "Git & Bóveda Digital",
+        "proyecto": "Perfil Épico en GitHub con Badges, Trofeos y Portafolio Visual",
         "semanas": [
             {
                 "semana": 1,
-                "titulo": "Estructura de Carpetas Inteligente",
-                "componente": "Jerarquía de almacenamiento, nombres estandarizados (kebab-case/camelCase), rutas absolutas vs relativas.",
-                "metodologia": "Taller 'Cero Caos': los alumnos reorganizan en 20 minutos su carpeta de descargas y documentos bajo un estándar limpio.",
-                "habilidad": "Organización profesional de archivos digitales que previene pérdidas de información y facilita proyectos en equipo.",
-                "justificacion": "El desorden de archivos cuesta miles de horas a estudiantes y profesionales; aprender a estructurar proyectos es la base de la ingeniería."
+                "titulo": "Misión Limpieza Galáctica: De 'Carpeta del Caos' a Bóveda Secreta",
+                "componente": "Jerarquía de almacenamiento, nombres estandarizados y carpetas maestras con emojis temáticos (📁 🚀 Proyectos, 🎮 Juegos, 🎨 Diseños).",
+                "metodologia": "Reto 'Inventario de Minecraft': los alumnos reciben un paquete de archivos revueltos y compiten por organizar su bóveda digital en 15 minutos con insignias de velocidad.",
+                "habilidad": "Estructurar archivos digitales de forma ordenada e intuitiva, asegurando que nunca más se extravíe un trabajo escolar o proyecto.",
+                "justificacion": "Convierte una tarea tradicionalmente aburrida en un juego de velocidad y orden con recompensa visual inmediata y paz mental."
             },
             {
                 "semana": 2,
-                "titulo": "Formatos Digitales y Extensiones Ocultas",
-                "componente": "Extensiones de archivo (`.png`, `.webp`, `.pdf`, `.zip`, `.html`, `.css`, `.js`), compresión y visualización de extensiones en el SO.",
-                "metodologia": "Demostración de seguridad: cómo los atacantes ocultan virus en falsas extensiones y cómo inspeccionar el formato real de un archivo.",
-                "habilidad": "Identificar al instante el tipo de archivo, su peso óptimo y su método de compresión para enviarlo por internet.",
-                "justificacion": "Ciberhigiene básica y comprensión de cómo los navegadores y sistemas leen los datos."
+                "titulo": "Caza de Archivos Espías: Memes, Stickers Transparentes y Formatos",
+                "componente": "Formatos digitales clave (`.png` transparente, `.webp`, `.pdf`, `.zip`, `.html`), compresión y detección de extensiones trampa.",
+                "metodologia": "Laboratorio de Stickers y Memes: crean un sticker transparente sin fondo para Discord/WhatsApp, empaquetan un regalo en `.zip` y juegan 'Among Us' detectando archivos camuflados.",
+                "habilidad": "Diferenciar formatos de archivos al instante, optimizar recursos visuales para internet y evitar trampas de malware camuflado.",
+                "justificacion": "Ciberhigiene y cultura digital aprendida a través de la creación de stickers y memes familiares para los estudiantes."
             },
             {
                 "semana": 3,
-                "titulo": "GitHub Visual (Arrastrar y Soltar)",
-                "componente": "Control de versiones en la nube: qué es un repositorio, interfaz web de GitHub y sincronización sin terminal.",
-                "metodologia": "Creación guiada de cuenta en GitHub y subida de su primer proyecto usando la interfaz web intuitiva.",
-                "habilidad": "Publicar proyectos en la plataforma donde trabaja el 90% de los desarrolladores del planeta.",
-                "justificacion": "Construye su currículum digital desde 4to grado; las universidades y empleadores valoran repositorios reales por encima de diplomas en papel."
+                "titulo": "GitHub para Creadores: La Nube Mágica de Drag & Drop",
+                "componente": "Control de versiones visual: repositorios públicos en GitHub y sincronización arrastrando y soltando (100% libre de comandos de consola).",
+                "metodologia": "Misión 'Sube tu tesoro al mundo': crean su cuenta con avatar pixel-art o IA, arrastran su carpeta al navegador y celebran con animación de confeti su primer repositorio en vivo.",
+                "habilidad": "Publicar y respaldar proyectos en GitHub con total fluidez mediante la interfaz visual moderna que usan millones de creadores.",
+                "justificacion": "Eliminar la terminal de Git en las primeras etapas reduce la fricción a cero, permitiendo que el alumno se sienta parte de la comunidad global de programadores."
             },
             {
                 "semana": 4,
-                "titulo": "Proyecto Modular 2: Mi Portafolio en GitHub",
-                "componente": "Documentación técnica con Markdown: encabezados, listas, imágenes y enlaces en archivos `README.md`.",
-                "metodologia": "Sesión de diseño visual de su perfil de GitHub con plantillas prediseñadas y badges interactivos.",
-                "habilidad": "Crear documentación técnica atractiva que explica qué hace un proyecto y cómo usarlo.",
-                "justificacion": "La comunicación técnica escrita es la habilidad más buscada en el trabajo remoto y la educación superior."
+                "titulo": "Proyecto Modular 2: Perfil Épico en GitHub con Trofeos",
+                "componente": "Diseño de README interactivo con Markdown visual, badges coleccionables de tecnologías, videojuegos y estadísticas animadas.",
+                "metodologia": "Showcase de perfiles: con un generador visual de plantillas eligen sus habilidades favoritas, barritas de progreso y gifs, publicando su perfil profesional en vivo.",
+                "habilidad": "Crear una carta de presentación digital impactante en GitHub que funciona como currículum y portafolio público.",
+                "justificacion": "Dota al estudiante de un activo digital propio que puede presumir con un link público, consolidando su autoestima y pertenencia técnica."
             }
         ]
     },
@@ -407,88 +407,88 @@ modules_5to = [
     {
         "id": "5-1",
         "mes": 1,
-        "titulo": "Soporte Técnico Inteligente y Diagnóstico Rápido",
-        "tagline": "Diagnóstico visual de hardware, optimización de sistemas y asistencia remota",
-        "icono": "wrench",
+        "titulo": "Soporte Técnico Inteligente & Diagnóstico Express: Doctor PC",
+        "tagline": "El rayo X visual de tu máquina, modo turbo para acelerar la PC y telepatía de soporte",
+        "icono": "stethoscope",
         "color": "from-blue-600 to-indigo-600",
-        "tag": "Soporte & HelpDesk",
-        "proyecto": "Guía Rápida Visual de Primeros Auxilios Técnicos para Computadoras",
+        "tag": "Soporte Gamer & Doctor PC",
+        "proyecto": "El Botiquín Digital del Hogar: Guía Visual de Primeros Auxilios Técnicos",
         "semanas": [
             {
                 "semana": 1,
-                "titulo": "Monitoreo Visual del Estado de la PC",
-                "componente": "Salud de discos duros y SSDs mediante SMART (CrystalDiskInfo), sensores de temperatura y monitoreo de procesador.",
-                "metodologia": "Laboratorio en vivo: cada estudiante audita su propia computadora en 10 minutos y genera un diagnóstico preventivo.",
-                "habilidad": "Detectar si un disco duro está a punto de fallar antes de que se pierdan los archivos de la familia.",
-                "justificacion": "El mantenimiento predictivo ahorra miles de quetzales en recuperación de datos."
+                "titulo": "Doctor PC: El Rayo X de tu Computadora (Salud y Temperaturas)",
+                "componente": "Diagnóstico visual con herramientas portables (CrystalDiskInfo y HWMonitor), salud del disco duro (SMART) y barras de vida del procesador.",
+                "metodologia": "Misión de Chequeo Médico: cada alumno audita su propia computadora en 10 minutos con una app portable de 1 clic, midiendo 'temperatura cardíaca' y 'puntos de vida' de sus discos.",
+                "habilidad": "Detectar en 60 segundos si un equipo sufre de calentamiento excesivo o riesgo inminente de perder información familiar sin desarmar piezas.",
+                "justificacion": "Cero teoría aburrida; el chequeo visual en su propia máquina genera satisfacción inmediata, desmitifica el hardware y previene pérdidas costosas."
             },
             {
                 "semana": 2,
-                "titulo": "¿Por qué se pone lenta mi computadora?",
-                "componente": "Administrador de tareas avanzado, programas que inician con Windows, servicios en segundo plano y limpieza de temporales.",
-                "metodologia": "Taller 'Aceleración Express': pasos medibles para reducir el tiempo de inicio de la computadora a la mitad.",
-                "habilidad": "Optimizar el rendimiento de cualquier PC con Windows sin pagarle a un técnico ni formatear el equipo.",
-                "justificacion": "Autonomía técnica inmediata para el hogar y habilidad monetizable para prestar servicio a conocidos."
+                "titulo": "El Modo Turbo: ¡Acelera tu Computadora como un F1 en 15 Minutos!",
+                "componente": "Administrador de tareas visual, aplicaciones vampiro de inicio, servicios en segundo plano y limpieza segura de caché y temporales.",
+                "metodologia": "El Gran Reto del Cronómetro: miden con reloj en mano el tiempo de encendido antes y después de aplicar 3 trucos del 'Modo Turbo', celebrando en vivo los segundos ganados.",
+                "habilidad": "Acelerar notablemente el rendimiento de cualquier computadora con Windows sin formatear, sin programas dudosos y sin gastar dinero.",
+                "justificacion": "Sensación de victoria rápida (quick win): el alumno experimenta una mejora real y palpable en su herramienta diaria de estudio y juegos."
             },
             {
                 "semana": 3,
-                "titulo": "Asistencia Remota Segura (AnyDesk / RustDesk)",
-                "componente": "Protocolos de acceso remoto seguro, claves temporales de sesión, permisos de control y comunicación con el usuario.",
-                "metodologia": "Práctica en parejas: un alumno se conecta a la computadora de su compañero (con permiso) para resolver una falla simulada.",
-                "habilidad": "Prestar soporte técnico a distancia de forma profesional y segura desde su propia casa.",
-                "justificacion": "El soporte remoto es una de las primeras oportunidades de trabajo freelance para jóvenes en tecnología."
+                "titulo": "Misión Rescate Remoto: Telepatía Digital con AnyDesk / RustDesk",
+                "componente": "Protocolos de soporte remoto seguro, códigos temporales de sesión, control compartido de mouse/pantalla y privacidad de datos.",
+                "metodologia": "Simulacro de Rescate en Parejas: un alumno simula un problema gracioso en su pantalla y su compañero se conecta a distancia con código temporal para solucionarlo en vivo.",
+                "habilidad": "Prestar asistencia técnica remota a distancia de forma profesional, ética y segura desde su propia casa.",
+                "justificacion": "La dinámica cooperativa fomenta la camaradería, elimina el miedo a intervenir equipos y enseña una de las habilidades freelance más demandadas."
             },
             {
                 "semana": 4,
-                "titulo": "Proyecto Modular 1: Manual de Primeros Auxilios",
-                "componente": "Documentación de procedimientos técnicos y árbol de soluciones para las 5 fallas más comunes de computadoras.",
-                "metodologia": "Elaboración de una infografía técnica interactiva que resume soluciones a: 'Pantalla congelada', 'Sin audio', 'Internet lento', etc.",
-                "habilidad": "Sistematizar conocimientos técnicos en un formato accesible para usuarios no tecnológicos.",
-                "justificacion": "Desarrolla la empatía y la comunicación clara que exige el servicio de mesa de ayuda (Help Desk)."
+                "titulo": "Proyecto Modular 1: Botiquín Digital del Hogar",
+                "componente": "Sistematización visual de fallas comunes y diagramas interactivos de solución ('Sin internet', 'Pantalla congelada', 'Audio mudo').",
+                "metodologia": "Elaboración de la Guía Geek de Supervivencia: usan plantillas en Canva o Docs para crear una infografía coleccionable tipo árbol de decisiones de videojuego.",
+                "habilidad": "Traducir problemas técnicos complejos en pasos sencillos e intuitivos para que cualquier miembro de la familia pueda resolver emergencias.",
+                "justificacion": "Valida al estudiante ante su familia como el referente tecnológico del hogar, fortaleciendo su autoestima y compromiso con el curso."
             }
         ]
     },
     {
         "id": "5-2",
         "mes": 2,
-        "titulo": "Redes Prácticas, Conectividad y Consumo de Datos (APIs)",
-        "tagline": "Cómo viaja internet y cómo conectar páginas con datos en tiempo real",
-        "icono": "network",
+        "titulo": "Redes Prácticas, Trucos de Conectividad y Consumo de APIs Pop",
+        "tagline": "Hacks legales de Wi-Fi, DNS gamer y conexión mágica a datos en vivo con IA",
+        "icono": "wifi",
         "color": "from-teal-600 to-emerald-600",
-        "tag": "Redes & APIs",
-        "proyecto": "Widget o Tablero Web en Vivo que Consume Datos de Internet",
+        "tag": "Redes & APIs Pop",
+        "proyecto": "Mi Tablero Widget Pop: Datos en Vivo Publicados en Internet",
         "semanas": [
             {
                 "semana": 1,
-                "titulo": "Dominando el Wi-Fi de la Casa",
-                "componente": "Frecuencias 2.4 GHz vs 5 GHz, puertos del router, servidores DNS rápidos (Cloudflare 1.1.1.1 / Google 8.8.8.8) y comandos de red (`ping`).",
-                "metodologia": "Auditoría en vivo: medir velocidad, cambiar DNS en la computadora y comprobar la mejora de latencia con `ping`.",
-                "habilidad": "Configurar y optimizar la conexión a internet de la casa para que no se caiga durante clases o videollamadas.",
-                "justificacion": "Resuelve los dolores de cabeza cotidianos de conectividad en el hogar y en entornos de trabajo remoto."
+                "titulo": "Cazadores de Señal: Optimización de Wi-Fi, Ping Bajo y DNS Gamer",
+                "componente": "Frecuencias 2.4 GHz vs 5 GHz, canales de red, latencia (ping) y servidores DNS ultrarrápidos (Cloudflare 1.1.1.1 / Google 8.8.8.8).",
+                "metodologia": "Misión 'Radar de Cobertura': usan una app visual en el celular/PC para encontrar la zona dorada de Wi-Fi en casa, configuran el DNS gamer y ven bajar su ping en vivo.",
+                "habilidad": "Configurar y optimizar la conexión a internet doméstica para que no se caiga ni tenga lag durante clases virtuales o partidas online.",
+                "justificacion": "Resuelve directamente la principal frustración del estudiante virtual (conexión lenta) con soluciones prácticas y medibles de aplicación inmediata."
             },
             {
                 "semana": 2,
-                "titulo": "¿Qué es una API en palabras simples?",
-                "componente": "Protocolo HTTP, peticiones GET, formato de datos JSON y modelo de intercambio de datos entre plataformas.",
-                "metodologia": "Demostración visual con el navegador: abrir una API pública de chistes o clima y ver cómo la información viaja en texto JSON.",
-                "habilidad": "Entender cómo las aplicaciones modernas intercambian información entre servidores de todo el mundo.",
-                "justificacion": "Todo el ecosistema digital (Uber, WhatsApp, bancos, redes) funciona mediante APIs."
+                "titulo": "La Máquina Expendedora de Datos: Explorando APIs Pop",
+                "componente": "Concepto visual de APIs, formato de datos JSON, peticiones HTTP GET y comunicación entre aplicaciones de internet.",
+                "metodologia": "El Safari de APIs: exploran APIs públicas divertidas desde el navegador (PokeAPI, chistes, memes, clima) y al cambiar parámetros en la URL ven cambiar los datos en tiempo real.",
+                "habilidad": "Comprender de manera intuitiva cómo viajan y se comparten los datos entre servidores mundiales sin memorizar teoría abstracta.",
+                "justificacion": "Aprender jugando con datos que les apasionan (Pokémon, memes) hace que un concepto complejo de ingeniería web se sienta como un juego."
             },
             {
                 "semana": 3,
-                "titulo": "Consumiendo Datos en Vivo con JavaScript",
-                "componente": "Uso de la función nativa `fetch()` en JavaScript para solicitar datos y mostrarlos en el HTML sin recargar la página.",
-                "metodologia": "Vibe coding guiado: pedirle a la IA el código para traer el clima de Guatemala o el precio del Bitcoin y mostrarlo con estilo.",
-                "habilidad": "Conectar cualquier página web con fuentes de datos externas en tiempo real en menos de 10 líneas de código.",
-                "justificacion": "Las páginas web estáticas son cosas del pasado; las empresas pagan por aplicaciones que muestran datos vivos."
+                "titulo": "Vibe Coding con Datos Vivos: Invocando la Magia de APIs con IA",
+                "componente": "Integración de llamadas a APIs (`fetch`) con herramientas de Vibe Coding (v0.dev / Bolt.new) para generar interfaces dinámicas.",
+                "metodologia": "Taller de Invocación Web: piden a la IA en lenguaje natural una tarjeta interactiva que muestre un Pokémon aleatorio, meme o clima al presionar un botón brillante.",
+                "habilidad": "Conectar interfaces web interactivas con fuentes de datos externas en tiempo real con ayuda de inteligencia artificial.",
+                "justificacion": "Cero fricción de sintaxis en JavaScript; la IA genera la estructura y el estudiante vive la emoción de ver su aplicación cobrando vida en minutos."
             },
             {
                 "semana": 4,
-                "titulo": "Proyecto Modular 2: Tablero de Datos en Vivo",
-                "componente": "Diseño de interfaz de dashboard con actualización automática de datos de la API.",
-                "metodologia": "Cada alumno elige su fuente de datos (clima, resultados deportivos, cotizaciones o noticias) y publica su widget.",
-                "habilidad": "Construir un producto web dinámico que se actualiza solo sin intervención humana.",
-                "justificacion": "Primer paso hacia la creación de paneles de control y software de analítica."
+                "titulo": "Proyecto Modular 2: Mi Tablero Widget Pop en Internet",
+                "componente": "Maquetación final del widget temático, despliegue gratuito con 1 clic (Vercel / Netlify) y generación de código QR.",
+                "metodologia": "Lanzamiento y Test Móvil: publican su widget dinámico en la nube, generan su QR y lo abren en su propio teléfono celular para compartirlo con el grupo.",
+                "habilidad": "Desplegar un producto web dinámico en internet accesible desde cualquier smartphone del mundo.",
+                "justificacion": "Ver su creación viva funcionando en su propio celular en el mes 2 genera una inyección monumental de motivación y orgullo para el resto del año."
             }
         ]
     },

@@ -11,7 +11,8 @@
 Este programa adapta las competencias oficiales del Ministerio de Educación de Guatemala (MINEDUC) a la realidad de las clases virtuales de **40 minutos** en Home School mediante la metodología **VIBE CODING**:
 
 * **¿Qué es Vibe Coding?** Es el nuevo estándar de la industria donde los alumnos dirigen la creación de software comunicándose en lenguaje natural con herramientas de Inteligencia Artificial (v0, Bolt, Cursor, Replit). En lugar de perder semanas memorizando sintaxis o corrigiendo errores de tipeo, los estudiantes actúan como directores de producto: promptean, prueban en vivo, iteran estilos y conectan servicios reales en minutos.
-* **4to Grado:** Dominan el hardware básico, la **ofimática colaborativa en la nube (Google Workspace)**, la lógica mediante Vibe Coding con JavaScript, diseño web responsivo y creación de **escenas y modelos 3D en PlayCanvas**, publicando su proyecto interactivo en internet con Vercel.
+* **Estrategia Lúdica de Inicio (Meses 1 y 2):** Para reducir la fricción inicial y allanar la curva de aprendizaje a las 07:00 AM, los dos primeros módulos de cada grado están estructurados con **sesiones 100% lúdicas, retos interactivos tipo videojuego y victorias rápidas (quick wins)**. En 4to grado usan simuladores 3D de ensamble gamer, mascotas virtuales en el editor (*VS Code Pets*) y perfiles con medallas en GitHub sin terminal. En 5to grado aplican el "Modo Turbo" para acelerar su PC en 15 minutos, rescate técnico cooperativo en parejas y exploración divertida de APIs (PokeAPI, memes) publicadas en el celular con código QR.
+* **4to Grado:** Dominan el hardware básico mediante simuladores 3D, la **ofimática colaborativa en la nube (Google Workspace)**, la lógica mediante Vibe Coding con JavaScript, diseño web responsivo y creación de **escenas y modelos 3D en PlayCanvas**, publicando su proyecto interactivo en internet con Vercel.
 * **5to Grado:** Aplican soporte técnico y **ofimática avanzada con dashboards**, integrando **Google Firebase** (base de datos en tiempo real y login con Google con 1 clic), **sesiones de Vibe Coding con IA y Agentes Autónomos**, y pasarelas de pago, culminando su **Seminario de Graduación** con un producto digital funcional listo para vender.
 
 ---
@@ -49,7 +50,8 @@ flowchart TD
 
 Para revisar el contenido desglosado semana a semana de cada grado, haz clic en sus respectivos documentos:
 
-* 🌐 **[Website Interactivo del Pensum (index.html)](file:///d:/DESARROLLO/PENSUM%20HOME%20SCHOOL/index.html):** Plataforma web interactiva completa para explorar los 18 módulos y 72 semanas con buscador en vivo, desglose de componentes, metodología, habilidad y justificación.
+* 🌐 **[Website Interactivo del Pensum (index.html)](file:///d:/DESARROLLO/PENSUM%20HOME%20SCHOOL/index.html):** Plataforma web interactiva para estudiantes y padres para explorar los 18 módulos y 72 semanas.
+* 👨‍🏫 **[Portal del Tutor & Guía de Clase Diaria (guia_tutor.html)](file:///d:/DESARROLLO/PENSUM%20HOME%20SCHOOL/guia_tutor.html):** Herramienta web exclusiva para el docente con minutero interactivo de 40 minutos (07:00 a 07:40 AM), checklist pre-clase, prompts maestros listos para copiar con 1 clic, enlaces a recursos de software y troubleshooting rápido.
 
 * 📘 **[pensum_4to_grado.md](file:///d:/DESARROLLO/PENSUM%20HOME%20SCHOOL/pensum_4to_grado.md):** 36 semanas de 4to Grado (Hardware, GitHub visual, Ofimática colaborativa, Lógica y Web con Vibe Coding, PlayCanvas 3D y Despliegue en Vercel).
 * 📕 **[pensum_5to_grado.md](file:///d:/DESARROLLO/PENSUM%20HOME%20SCHOOL/pensum_5to_grado.md):** 36 semanas de 5to Grado (Soporte inteligente, Dashboards en Sheets, Firebase Firestore/Auth, Vibe Coding Full-Stack, IA práctica, automatizaciones y lanzamiento de producto).

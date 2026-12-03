@@ -41,23 +41,23 @@ flowchart LR
 
 ---
 
-### MÓDULO 1 (Mes 1): Hardware Práctico y Herramientas del Creador Digital
+### MÓDULO 1 (Mes 1): Hardware Práctico & Laboratorio Gamer (Arma y Personaliza tu Estación)
 *Base oficial: Componentes del equipo, hardware, periféricos y ergonomía.*
-* **Semana 1:** Exploración visual del computador: ¿Qué hay dentro de mi PC/Laptop? Uso de simulador 3D interactivo para identificar piezas sin abrirlas.
-* **Semana 2:** Puertos, cables y conectores esenciales: USB-C, HDMI, audio, adaptadores y cómo conectar múltiples pantallas.
-* **Semana 3:** Mi primera herramienta profesional: Instalación amigable de Visual Studio Code con extensiones visuales y asistentes de IA.
-* **Semana 4 (Proyecto del Módulo):** *"Ficha Técnica Visual de mi Computadora Ideal"*: Catálogo visual de componentes y periféricos diseñado con herramientas digitales.
-* *Respaldo Asincrónico:* Video de 8 minutos con el paso a paso para instalar VS Code y configurar extensiones.
+* **Semana 1 (Simulador 3D tipo Videojuego):** Desarmando y ensamblando una PC Gamer en 3D: arquitectura interna explicada con analogías de juegos (CPU como cerebro, GPU para 3D, RAM como mochila rápida y SSD como cofre del tesoro). Misión en vivo con simulador interactivo web (estilo PC Building Simulator), encendiendo luces RGB virtuales y celebrando el arranque sin tocar componentes físicos.
+* **Semana 2 (Misión Detective de Conexiones):** El desafío de los cables y puertos: USB-C, Thunderbolt, HDMI 2.1, adaptadores y mandos. Reto express interactivo de 5 minutos conectando un celular o tablet como segunda pantalla de la PC.
+* **Semana 3 (Pimp My Code):** Tunear la nave de código: instalación guiada de Visual Studio Code con temas neón (Cyberpunk / SynthWave) y extensiones lúdicas con mascotas virtuales (*VS Code Pets*: gatitos o dragones caminando en pantalla mientras programan).
+* **Semana 4 (Proyecto del Módulo):** *"Showroom Virtual: Mi Estación Gamer (BattleStation) y Ficha Interactiva"*: Diseño visual de su PC soñada con barras de poder estilo RPG/Pokémon y captura de su VS Code tuneado listo para programar.
+* *Respaldo Asincrónico:* Video lúdico de 7 minutos con el paso a paso para activar temas neón y mascotas virtuales en VS Code.
 
 ---
 
-### MÓDULO 2 (Mes 2): Organización de Archivos y Portafolio en GitHub
+### MÓDULO 2 (Mes 2): Organización Mágica de Archivos & Mi Portafolio Épico en GitHub
 *Base oficial: Administración de archivos, almacenamiento en la nube, seguridad y documentación.*
-* **Semana 1:** Organización inteligente de archivos: cómo crear carpetas maestras para que nunca se pierda un trabajo o tarea.
-* **Semana 2:** Formatos digitales clave: diferencias prácticas entre `.png`, `.jpg`, `.pdf`, `.zip` y archivos web (`.html`, `.css`, `.js`).
-* **Semana 3:** Creación de cuenta en GitHub y uso de la interfaz web visual para subir proyectos arrastrando y soltando (cero comandos difíciles).
-* **Semana 4 (Proyecto del Módulo):** *"Mi Primer Portafolio en la Nube"*: Carpeta maestra y perfil de GitHub con presentación personal documentada.
-* *Respaldo Asincrónico:* Guía visual de 1 página: *"Cómo subir archivos a GitHub arrastrando y soltando"*.
+* **Semana 1 (Reto 'Inventario de Minecraft'):** Misión Limpieza Galáctica: de 'Carpeta del Caos' a Bóveda Secreta. Los alumnos reciben un paquete de archivos revueltos y compiten por ordenar su bóveda digital en 15 minutos usando emojis temáticos (📁 🚀 Proyectos, 🎮 Juegos, 🎨 Diseños).
+* **Semana 2 (Laboratorio de Stickers y Memes):** Caza de archivos espías y formatos ocultos. Crean stickers transparentes `.png` sin fondo para Discord/WhatsApp, empaquetan un regalo en `.zip` y juegan a detectar extensiones trampa camufladas estilo 'Among Us' (`.pdf.exe`).
+* **Semana 3 (La Nube Mágica de Drag & Drop):** GitHub para creadores: crean su cuenta con avatar pixel-art o generado por IA, y aprenden a respaldar sus proyectos simplemente arrastrando carpetas al navegador (100% libre de comandos de consola), celebrando con confeti en pantalla.
+* **Semana 4 (Proyecto del Módulo):** *"Mi Perfil Épico en GitHub con Trofeos y Badges"*: Perfil interactivo con generador visual de Markdown con badges coleccionables de tecnologías, videojuegos y estadísticas animadas de habilidades.
+* *Respaldo Asincrónico:* Guía visual de 1 página: *"Cómo subir tus proyectos a GitHub arrastrando y soltando en 3 clics"*.
 
 ---
 

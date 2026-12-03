@@ -23,12 +23,14 @@ Nuestra propuesta adopta el paradigma más innovador y demandado de la industria
 El **Vibe Coding** es la metodología donde los estudiantes actúan como directores de producto: **describen lo que quieren construir en lenguaje natural a herramientas avanzadas de Inteligencia Artificial (v0, Bolt, Cursor, Replit)**, y la IA genera el código base en segundos. Los estudiantes prueban, modifican estilos, conectan bases de datos y personalizan la lógica en tiempo real.
 
 * **Resultados en 40 Minutos:** El alumno no se queda atascado en un error de dedo. En una sola clase diseña, genera y ve funcionando una aplicación web o un entorno 3D.
+* **Estrategia Lúdica de Inicio (Meses 1 y 2 - Cero Fricción):** Para evitar la deserción, desgano o apatía a las 07:00 AM, los dos primeros módulos de cada curso están diseñados con sesiones altamente divertidas, lúdicas y fáciles de completar (quick wins). Mediante simuladores 3D tipo videojuego, mascotas virtuales en el editor, aceleración turbo de sus propias computadoras y retos cooperativos, el estudiante experimenta victorias inmediatas, allana su curva de aprendizaje y dispara su motivación desde el día 1.
 * **Cero Tareas Diarias para la Casa:** Toda la construcción y práctica se realiza y termina dentro de los 40 minutos de clase, respetando los compromisos extracurriculares de los estudiantes.
 * **Bases de Datos Fáciles con Google Firebase:** Olvidamos las bases de datos difíciles de configurar. Usamos **Firebase (Firestore & Auth)** para que los estudiantes guarden datos en tiempo real y creen inicios de sesión con Google en pocos clics.
 * **Escenas 3D Visuales en PlayCanvas:** En 4to grado crean showrooms y modelos 3D interactivos en la nube mediante un editor visual, y usan Vibe Coding para darles movimiento y física.
 * **Agentes de IA y Productos Vendibles en 5to Grado:** Crean asistentes autónomos de atención y publican herramientas web monetizables con pasarelas de pago reales (Gumroad / Lemon Squeezy).
 * **Respaldo Asincrónico Total:** Grabación diaria de 40 min + **Hoja de Ruta Asincrónica de 1 Página** para alumnos que falten por competencias o viajes.
 * 🌐 **Plataforma Web Interactiva Incluida:** Se ha creado una web interactiva completa ([index.html](file:///d:/DESARROLLO/PENSUM%20HOME%20SCHOOL/index.html)) donde se pueden explorar visualmente todos los módulos, semanas, componentes, metodologías, habilidades adquiridas y justificaciones en tiempo real.
+* 👨‍🏫 **Portal del Tutor & Guía Diaria de Clase ([guia_tutor.html](file:///d:/DESARROLLO/PENSUM%20HOME%20SCHOOL/guia_tutor.html)):** Tablero docente con cronómetro interactivo para las 4 fases de la sesión (07:00 a 07:40 AM), checklist de 3 minutos previos, prompts maestros listos para copiar con 1 clic, enlaces directos a recursos digitales y guía de troubleshooting para que ningún alumno se quede atrás.
 
 ---
 
@@ -62,16 +64,16 @@ flowchart LR
     G4_8 --> G4_9["M9: Vibe Coding 3D y Despliegue"]
 ```
 
-* **MÓDULO 1 (Mes 1): Hardware Práctico y Herramientas del Creador Digital:**
-  * Anatomía visual de la computadora (CPU, GPU, RAM, SSD) usando simuladores 3D interactivos.
-  * Puertos, cables y periféricos modernos (USB-C, HDMI, adaptadores).
-  * Instalación y configuración de Visual Studio Code con extensiones visuales y asistentes de IA.
-  * *Proyecto Modular:* Ficha técnica visual de componentes y estación de trabajo lista.
-* **MÓDULO 2 (Mes 2): Organización de Archivos y Portafolio en GitHub:**
-  * Estructura inteligente de carpetas en la nube para no perder ningún trabajo.
-  * Formatos digitales clave (`.png`, `.jpg`, `.pdf`, `.zip`, `.html`, `.css`, `.js`).
-  * Creación de cuenta en GitHub y uso de interfaces visuales para guardar proyectos arrastrando y soltando (cero comandos difíciles).
-  * *Proyecto Modular:* Portafolio digital en la nube con presentación personal documentada.
+* **MÓDULO 1 (Mes 1): Hardware Práctico & Laboratorio Gamer (Arma y Personaliza tu Estación):**
+  * Desarmando y ensamblando una PC Gamer en 3D con simuladores interactivos web (estilo PC Building Simulator).
+  * El desafío de los cables y puertos: reto express de 5 minutos conectando tablet/celular como segunda pantalla.
+  * *Pimp My Code:* Instalación amigable de Visual Studio Code con temas neón y mascotas virtuales (*VS Code Pets*).
+  * *Proyecto Modular:* Showroom Virtual de su *BattleStation* y ficha interactiva estilo carta RPG/Pokémon.
+* **MÓDULO 2 (Mes 2): Organización Mágica de Archivos & Mi Portafolio Épico en GitHub:**
+  * Reto "Inventario de Minecraft": transformar la carpeta del caos en una bóveda secreta organizada con emojis.
+  * Laboratorio de stickers y memes: creación de `.png` transparentes y ciberseguridad contra archivos espías camuflados.
+  * GitHub para creadores: respaldo en la nube arrastrando y soltando (100% libre de comandos oscuros de consola).
+  * *Proyecto Modular:* Perfil épico en GitHub con badges coleccionables, trofeos y estadísticas animadas.
 * **MÓDULO 3 (Mes 3): Software Seguro, Mantenimiento Básico y Máquinas Virtuales:**
   * Instalación limpia de programas en 1 clic con herramientas como *Ninite* (cero virus y cero publicidad).
   * Controladores y resolución de problemas de audio y Wi-Fi.
@@ -123,16 +125,16 @@ flowchart LR
     G5_8 --> G5_9["M9: Seminario: Producto Vendible"]
 ```
 
-* **MÓDULO 1 (Mes 1): Soporte Técnico Inteligente y Diagnóstico Rápido:**
-  * Diagnóstico visual de componentes: temperaturas, salud de discos y rendimiento en 1 minuto (CrystalDiskInfo).
-  * Optimización de computadoras lentas: limpieza de archivos temporales y programas de inicio.
-  * Asistencia técnica remota segura con herramientas como AnyDesk / RustDesk.
-  * *Proyecto Modular:* Protocolo visual de primeros auxilios para las 5 fallas más comunes de computadoras.
-* **MÓDULO 2 (Mes 2): Redes Prácticas, Conectividad y Consumo de Datos (APIs):**
-  * Cómo optimizar el Wi-Fi en casa: frecuencias 2.4 vs 5 GHz, pruebas de velocidad y cambio de servidores DNS.
-  * ¿Qué es una API en palabras simples? Cómo se conectan los sitios en internet.
-  * Conectar páginas web con datos del mundo real (clima en vivo, finanzas o noticias) en 3 líneas de código.
-  * *Proyecto Modular:* Widget o tablero web que muestra información actualizada automáticamente desde internet.
+* **MÓDULO 1 (Mes 1): Soporte Técnico Inteligente & Diagnóstico Express (Doctor PC):**
+  * Doctor PC: Chequeo médico de la máquina con herramientas portables de 1 clic, barritas de vida y temperaturas.
+  * El Gran Reto del Cronómetro: Modo Turbo para acelerar el arranque de la PC en 15 minutos sin formatear.
+  * Simulacro de rescate cooperativo en parejas: soporte remoto seguro con RustDesk / AnyDesk por voz.
+  * *Proyecto Modular:* El Botiquín Digital del Hogar: infografía coleccionable para resolver las 5 fallas más comunes.
+* **MÓDULO 2 (Mes 2): Redes Prácticas, Trucos de Conectividad y Consumo de APIs Pop:**
+  * Cazadores de señal: mapa de cobertura Wi-Fi en casa, configuración de DNS gamer y caída de ping en vivo.
+  * La Máquina Expendedora de Datos: Safari de APIs divertidas (PokeAPI, memes, clima) exploradas desde el navegador.
+  * Vibe Coding con IA: invocar datos vivos en interfaces visuales con lenguaje natural y cero sintaxis manual compleja.
+  * *Proyecto Modular:* Mi Tablero Widget Pop publicado en la nube y probado en vivo en su propio celular con código QR.
 * **MÓDULO 3 (Mes 3): Ofimática Avanzada, Dashboards y Automatización de Datos (TIC):**
   * Fórmulas inteligentes en Google Sheets (`BUSCARV / XLOOKUP`, `SI`, filtros rápidos).
   * Tablas dinámicas y gráficos visuales interactivos para resumir grandes listas de información.
